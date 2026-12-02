@@ -8,5 +8,15 @@
     "isLimited": false,
     "imageUrl": "https://raw.githubusercontent.com/SiYulKim1605/CardVault/main/uploads/312ab5c939d04281bd58c5370c9b89f6.png",
     "id": "60f0a292-a3b4-4417-a9c5-112f18e59c05"
+  },
+  {
+    "name": "TEST",
+    "description": "",
+    "eventId": "",
+    "rarity": "COMMON",
+    "acquisitionType": "BUTTON",
+    "isLimited": false,
+    "imageUrl": "https://raw.githubusercontent.com/SiYulKim1605/CardVault/main/uploads/3db7fb1cb8714ed892f987c77b626105.png",
+    "id": "29b2cc42-e46d-4d75-8b1f-4e3aeb598d25"
   }
 ]
