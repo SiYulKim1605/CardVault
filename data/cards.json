@@ -2,7 +2,7 @@
   {
     "name": "TEST",
     "description": "",
-    "eventId": "",
+    "eventId": "event_001",
     "rarity": "COMMON",
     "acquisitionType": "BUTTON",
     "isLimited": false,
