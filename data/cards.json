@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "name": "TEST",
+    "description": "",
+    "eventId": "",
+    "rarity": "COMMON",
+    "acquisitionType": "BUTTON",
+    "isLimited": false,
+    "imageUrl": "https://raw.githubusercontent.com/SiYulKim1605/CardVault/main/uploads/312ab5c939d04281bd58c5370c9b89f6.png",
+    "id": "60f0a292-a3b4-4417-a9c5-112f18e59c05"
+  }
+]
